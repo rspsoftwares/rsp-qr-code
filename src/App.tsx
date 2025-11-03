@@ -1,6 +1,6 @@
-import React, { useState, useRef } from 'react'
+import { useState } from 'react'
 import QRCode from 'qrcode'
-import { Download, Copy, QrCode, Settings, Palette } from 'lucide-react'
+import { Download, Copy, QrCode, Settings } from 'lucide-react'
 
 interface QRCodeOptions {
   width: number
@@ -27,7 +27,7 @@ function App() {
     errorCorrectionLevel: 'M'
   })
 
-  const canvasRef = useRef<HTMLCanvasElement>(null)
+  
 
   const generateQRCode = async () => {
     if (!text.trim()) return
