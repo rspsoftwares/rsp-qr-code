@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import QRCode from 'qrcode'
 import { Download, Copy, QrCode, Settings } from 'lucide-react'
+// import Footer from "./components/Footer";
 
 interface QRCodeOptions {
   width: number
